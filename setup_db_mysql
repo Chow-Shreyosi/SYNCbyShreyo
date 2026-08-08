@@ -1,0 +1,22 @@
+
+CREATE DATABASE music_player_db;
+USE music_player_db;
+
+CREATE TABLE songs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    title VARCHAR(255) NOT NULL,
+    artist VARCHAR(255) NOT NULL,
+    duration VARCHAR(50) NOT NULL,
+    src VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+INSERT INTO songs (title, artist, duration, src) VALUES
+('Maand', 'Hasan Raheem', '4:20', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176218/maand_dsczuo.mp3'),
+('Sun Saawariya', 'Yaani Karnawat', '2:39', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176298/sunsaawaariya_zth8xe.mp3'),
+('Bairan', 'Sumit, Anuj', '2:30', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176162/bairan_xohymf.mp3'),
+('Arz Kiya Hai', 'Anuv Jain', '4:54', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176103/arzkiyahai_onngog.mp3'),
+('Jahaan', 'Jai Dhir', '3:26', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176189/Jahaan_zndbja.mp3'),
+('Ve Haaniyaan', 'Danny, Avvy Sra, Sagar', '4:00', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176326/vehaniya_rlrhup.mp3'),
+('Manchala', 'Shafqat Amanat Ali, Nupur Pant', '3:47', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176245/manchala_n6xcms.mp3'),
+('Saal', 'Ishpreet Singh, Khushraj Hussain', '3:08', 'https://res.cloudinary.com/pvzkywce/video/upload/v1786176274/saal_zpowzz.mp3');
